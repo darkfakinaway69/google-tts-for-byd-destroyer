@@ -1,0 +1,122 @@
+{
+  "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "App name and icon",
+      "description": "Adds an icon to the apps list that opens Google's list of languages and voices, to download them (BYD head units hide the Android settings page that normally opens it), and gives the app a name of your choice instead of \"Speech Recognition and Synthesis from Google\".",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.tts",
+          "name": "Speech Recognition & Synthesis (Google Text-to-speech)",
+          "description": "Get the APKM bundle of googletts.google-speech-apk_20261109.02_p1.1039299754 from APKMirror.",
+          "apkFileType": "APKM",
+          "appIconColor": "#4C8CF4",
+          "signatures": [
+            "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+            "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "googletts.google-speech-apk_20261109.02_p1.1039299754",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "appName",
+          "title": "App name",
+          "description": "Any name you like. It is shown under the icon, in Android's app list, and where Maps and other apps let you choose a voice app.",
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "Google TTS Morphe",
+          "values": {
+            "Google TTS Morphe": "Google TTS Morphe",
+            "Google TTS": "Google TTS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "MicroG support",
+      "description": "Makes voice downloads work without Google Play services, with Morphe MicroG 8.0 or newer (app.morphe.android.gms). Without MicroG it uses Android's own secure connection.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.tts",
+          "name": "Speech Recognition & Synthesis (Google Text-to-speech)",
+          "description": "Get the APKM bundle of googletts.google-speech-apk_20261109.02_p1.1039299754 from APKMirror.",
+          "apkFileType": "APKM",
+          "appIconColor": "#4C8CF4",
+          "signatures": [
+            "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+            "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "googletts.google-speech-apk_20261109.02_p1.1039299754",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Package name",
+      "description": "Gives the app its own package name, app.morphe.android.tts, so it installs next to Google's speech app. Apps with a voice app setting list it there.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.tts",
+          "name": "Speech Recognition & Synthesis (Google Text-to-speech)",
+          "description": "Get the APKM bundle of googletts.google-speech-apk_20261109.02_p1.1039299754 from APKMirror.",
+          "apkFileType": "APKM",
+          "appIconColor": "#4C8CF4",
+          "signatures": [
+            "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+            "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "googletts.google-speech-apk_20261109.02_p1.1039299754",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "packageName",
+          "title": "Package name",
+          "description": "Renamed (app.morphe.android.tts, the default): installs next to Google's own speech app. Original (com.google.android.tts): replaces it, for apps that only accept Google's name; uninstall Google's first, as the signature differs.",
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "app.morphe.android.tts",
+          "values": {
+            "app.morphe.android.tts (renamed, default)": "app.morphe.android.tts",
+            "com.google.android.tts (original)": "com.google.android.tts"
+          }
+        }
+      ]
+    }
+  ]
+}
