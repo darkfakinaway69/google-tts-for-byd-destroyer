@@ -46,8 +46,8 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 ## Use it in your apps
 
 - **[Google Maps Automotive](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer)**: BYD Settings → Voice.
-- **BYD Destroyer Assistant**: Settings → Answers → Voice app.
-- **BYD Destroyer Services**: App → Voice → Speech app.
+- **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)**: Settings → Answers → Voice app.
+- **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)**: App → Voice → Speech app.
 
 ## Languages
 
