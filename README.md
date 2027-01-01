@@ -22,7 +22,7 @@ It has 81 languages and variants. Downloaded voices work without internet.
 2. Download the version below (APKM) from [APKMirror](https://www.apkmirror.com/).
 3. In Morphe Manager, add this patch source: `https://github.com/darkfakinaway69/google-tts-for-byd-destroyer`
 4. Patch it with all three patches and install it.
-5. On BYD, untick the app and Morphe MicroG under **Disable Autostart**.
+5. On BYD, untick the app and Morphe MicroG under **Disable Autostart**. Do this again after every update, or the voice may stop working.
 6. Open **Google TTS Morphe** and tap a language to download it.
 
 Then choose it as the voice app:
